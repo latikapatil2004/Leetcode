@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0164-maximum-gap](https://github.com/latikapatil2004/Leetcode/tree/master/0164-maximum-gap) |
 | [0645-set-mismatch](https://github.com/latikapatil2004/Leetcode/tree/master/0645-set-mismatch) |
 ## Hash Table
 |  |
@@ -29,9 +30,22 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0164-maximum-gap](https://github.com/latikapatil2004/Leetcode/tree/master/0164-maximum-gap) |
 | [0645-set-mismatch](https://github.com/latikapatil2004/Leetcode/tree/master/0645-set-mismatch) |
 ## Simulation
 |  |
 | ------- |
 | [3360-stone-removal-game](https://github.com/latikapatil2004/Leetcode/tree/master/3360-stone-removal-game) |
+## Bucket Sort
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/latikapatil2004/Leetcode/tree/master/0164-maximum-gap) |
+## Radix Sort
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/latikapatil2004/Leetcode/tree/master/0164-maximum-gap) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/latikapatil2004/Leetcode/tree/master/0164-maximum-gap) |
 <!---LeetCode Topics End-->
