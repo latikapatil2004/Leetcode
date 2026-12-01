@@ -48,4 +48,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/latikapatil2004/Leetcode/tree/master/0164-maximum-gap) |
+## Two Pointers
+|  |
+| ------- |
+| [0344-reverse-string](https://github.com/latikapatil2004/Leetcode/tree/master/0344-reverse-string) |
+## String
+|  |
+| ------- |
+| [0344-reverse-string](https://github.com/latikapatil2004/Leetcode/tree/master/0344-reverse-string) |
 <!---LeetCode Topics End-->
