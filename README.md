@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0164-maximum-gap](https://github.com/latikapatil2004/Leetcode/tree/master/0164-maximum-gap) |
 | [0645-set-mismatch](https://github.com/latikapatil2004/Leetcode/tree/master/0645-set-mismatch) |
+| [2231-largest-number-after-digit-swaps-by-parity](https://github.com/latikapatil2004/Leetcode/tree/master/2231-largest-number-after-digit-swaps-by-parity) |
 ## Simulation
 |  |
 | ------- |
@@ -56,4 +57,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/latikapatil2004/Leetcode/tree/master/0344-reverse-string) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [2231-largest-number-after-digit-swaps-by-parity](https://github.com/latikapatil2004/Leetcode/tree/master/2231-largest-number-after-digit-swaps-by-parity) |
 <!---LeetCode Topics End-->
