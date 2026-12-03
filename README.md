@@ -61,4 +61,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2231-largest-number-after-digit-swaps-by-parity](https://github.com/latikapatil2004/Leetcode/tree/master/2231-largest-number-after-digit-swaps-by-parity) |
+## Database
+|  |
+| ------- |
+| [0180-consecutive-numbers](https://github.com/latikapatil2004/Leetcode/tree/master/0180-consecutive-numbers) |
 <!---LeetCode Topics End-->
