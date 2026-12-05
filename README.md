@@ -18,10 +18,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/latikapatil2004/Leetcode/tree/master/0164-maximum-gap) |
+| [0347-top-k-frequent-elements](https://github.com/latikapatil2004/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0645-set-mismatch](https://github.com/latikapatil2004/Leetcode/tree/master/0645-set-mismatch) |
 ## Hash Table
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/latikapatil2004/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0645-set-mismatch](https://github.com/latikapatil2004/Leetcode/tree/master/0645-set-mismatch) |
 ## Bit Manipulation
 |  |
@@ -31,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/latikapatil2004/Leetcode/tree/master/0164-maximum-gap) |
+| [0347-top-k-frequent-elements](https://github.com/latikapatil2004/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0645-set-mismatch](https://github.com/latikapatil2004/Leetcode/tree/master/0645-set-mismatch) |
 | [2231-largest-number-after-digit-swaps-by-parity](https://github.com/latikapatil2004/Leetcode/tree/master/2231-largest-number-after-digit-swaps-by-parity) |
 ## Simulation
@@ -41,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/latikapatil2004/Leetcode/tree/master/0164-maximum-gap) |
+| [0347-top-k-frequent-elements](https://github.com/latikapatil2004/Leetcode/tree/master/0347-top-k-frequent-elements) |
 ## Radix Sort
 |  |
 | ------- |
@@ -60,9 +64,22 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/latikapatil2004/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [2231-largest-number-after-digit-swaps-by-parity](https://github.com/latikapatil2004/Leetcode/tree/master/2231-largest-number-after-digit-swaps-by-parity) |
 ## Database
 |  |
 | ------- |
 | [0180-consecutive-numbers](https://github.com/latikapatil2004/Leetcode/tree/master/0180-consecutive-numbers) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/latikapatil2004/Leetcode/tree/master/0347-top-k-frequent-elements) |
+## Counting
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/latikapatil2004/Leetcode/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/latikapatil2004/Leetcode/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
