@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1164-product-price-at-a-given-date](https://github.com/latikapatil2004/Leetcode/tree/master/1164-product-price-at-a-given-date) |
 | [1683-invalid-tweets](https://github.com/latikapatil2004/Leetcode/tree/master/1683-invalid-tweets) |
 | [1693-daily-leads-and-partners](https://github.com/latikapatil2004/Leetcode/tree/master/1693-daily-leads-and-partners) |
+| [1729-find-followers-count](https://github.com/latikapatil2004/Leetcode/tree/master/1729-find-followers-count) |
 ## Divide and Conquer
 |  |
 | ------- |
