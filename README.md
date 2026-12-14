@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/latikapatil2004/Leetcode/tree/master/0062-unique-paths) |
+| [1103-distribute-candies-to-people](https://github.com/latikapatil2004/Leetcode/tree/master/1103-distribute-candies-to-people) |
 | [3360-stone-removal-game](https://github.com/latikapatil2004/Leetcode/tree/master/3360-stone-removal-game) |
 ## Dynamic Programming
 |  |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [1103-distribute-candies-to-people](https://github.com/latikapatil2004/Leetcode/tree/master/1103-distribute-candies-to-people) |
 | [2295-replace-elements-in-an-array](https://github.com/latikapatil2004/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/latikapatil2004/Leetcode/tree/master/3360-stone-removal-game) |
 ## Bucket Sort
