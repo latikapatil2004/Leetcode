@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1683-invalid-tweets](https://github.com/latikapatil2004/Leetcode/tree/master/1683-invalid-tweets) |
 | [1693-daily-leads-and-partners](https://github.com/latikapatil2004/Leetcode/tree/master/1693-daily-leads-and-partners) |
 | [1729-find-followers-count](https://github.com/latikapatil2004/Leetcode/tree/master/1729-find-followers-count) |
+| [1890-the-latest-login-in-2020](https://github.com/latikapatil2004/Leetcode/tree/master/1890-the-latest-login-in-2020) |
 ## Divide and Conquer
 |  |
 | ------- |
