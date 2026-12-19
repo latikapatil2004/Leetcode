@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0164-maximum-gap](https://github.com/latikapatil2004/Leetcode/tree/master/0164-maximum-gap) |
 | [0347-top-k-frequent-elements](https://github.com/latikapatil2004/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0645-set-mismatch](https://github.com/latikapatil2004/Leetcode/tree/master/0645-set-mismatch) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/latikapatil2004/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2295-replace-elements-in-an-array](https://github.com/latikapatil2004/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 ## Hash Table
 |  |
@@ -62,10 +63,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/latikapatil2004/Leetcode/tree/master/0344-reverse-string) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/latikapatil2004/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## String
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/latikapatil2004/Leetcode/tree/master/0344-reverse-string) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/latikapatil2004/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
