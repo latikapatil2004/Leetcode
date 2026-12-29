@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0180-consecutive-numbers](https://github.com/latikapatil2004/Leetcode/tree/master/0180-consecutive-numbers) |
 | [1164-product-price-at-a-given-date](https://github.com/latikapatil2004/Leetcode/tree/master/1164-product-price-at-a-given-date) |
+| [1179-reformat-department-table](https://github.com/latikapatil2004/Leetcode/tree/master/1179-reformat-department-table) |
 | [1407-top-travellers](https://github.com/latikapatil2004/Leetcode/tree/master/1407-top-travellers) |
 | [1517-find-users-with-valid-e-mails](https://github.com/latikapatil2004/Leetcode/tree/master/1517-find-users-with-valid-e-mails) |
 | [1587-bank-account-summary-ii](https://github.com/latikapatil2004/Leetcode/tree/master/1587-bank-account-summary-ii) |
